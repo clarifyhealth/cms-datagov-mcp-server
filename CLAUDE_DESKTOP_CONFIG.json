@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cms-datagov": {
+      "command": "/home/erik/.npm-global/bin/cms-datagov-mcp-server",
+      "args": [],
+      "env": {}
+    }
+  }
+}

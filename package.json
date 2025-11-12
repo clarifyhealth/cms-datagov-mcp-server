@@ -1,0 +1,37 @@
+{
+  "name": "@clarify/cms-datagov-mcp-server",
+  "version": "1.0.4",
+  "description": "MCP server for accessing CMS healthcare data from data.cms.gov",
+  "type": "module",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "bin": {
+    "cms-datagov-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "cms",
+    "healthcare",
+    "data.gov",
+    "medicare",
+    "medicaid"
+  ],
+  "author": "Clarify Health Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "axios": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
