@@ -24,7 +24,7 @@
   "author": "Clarify Health Solutions",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.6.0",
+    "@modelcontextprotocol/sdk": "^1.24.0",
     "axios": "^1.7.0"
   },
   "devDependencies": {
